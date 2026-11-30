@@ -17,7 +17,7 @@
 
 ## About
 
-**Antimatter Dimensions** is an idle-incremental game created by Finnish developer Hevipelle, available on the [web](https://ivark.github.io/AntimatterDimensions), [Steam](https://store.steampowered.com/app/1399720/Antimatter_Dimensions/), [Android](https://play.google.com/store/apps/details?id=kajfosz.antimatterdimensions), and (soon) iOS. The game is known for its unfolding gameplay and multiple prestige layers.
+**Antimatter Dimensions** is an idle-incremental game created by Finnish developer Hevipelle, available on the [web](https://ivark.github.io/AntimatterDimensions), [Steam](https://store.steampowered.com/app/1399720/Antimatter_Dimensions/), [Android](https://play.google.com/store/apps/details?id=kajfosz.antimatterdimensions), and [iOS](https://apps.apple.com/us/app/antimatter-dimensions/id6738206800). The game is known for its unfolding gameplay and multiple prestige layers.
 
 **ADAnswersBot** is a multipurpose Discord bot developed by and for the Antimatter Dimensions community to provide accurate and reliable answers to game questions. The bot has served tens of thousands of people over the course of the past several years, and with the community's help, it shall be sustained for years to come. This bot was primarily developed by Earth (Jace Royer), a tester and contributor to the game, but many thanks to the following folks for making this possible:
 
