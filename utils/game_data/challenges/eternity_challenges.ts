@@ -340,7 +340,7 @@ export const eternityChallenges: Record<number, Record<number, EternityChallenge
       challenge: 6,
       completion: 2,
       recommendedTheorems: 175,
-      recommendedTree: "11,21,22,32,42,51,61,62,infinity,111,active,151|6!",
+      recommendedTree: "11,21,22,32,42,51,61,62,infinity,111,active,151,162|6!",
       note: "Remember to buy DimBoosts & manually purchase Replicanti Galaxies!"
     }),
     3: new EternityChallenge({
